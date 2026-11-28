@@ -328,7 +328,7 @@ export const GALLERY = [
   { src: "/images/chrome2.jpg", caption: "" },
   { src: "/images/chrome3.jpg", caption: "" },
   { src: "/images/chrome4.jpg", caption: "" },
-  { src: "/images/cpc.jpg", caption: "" },
+
   { src: "/images/ea.jpg", caption: "" },
   { src: "/images/ei.jpg", caption: "" },
   { src: "/images/ei2.jpg", caption: "" },
